@@ -36,9 +36,12 @@ crashlytics-build.properties
 *.aab
 *.unitypackage
 
-# ---- Submission material kept out of the repo ----
-/Docs/
+# ---- Personal prep material / large media kept out of the repo ----
+/Docs/VideoScript.md
+/Docs/HUD_EventDriven.cs.txt
 /Video/
+*.mp4
+*.zip
 
 # ---- OS ----
 .DS_Store
